@@ -1,0 +1,10 @@
+rows 60-80% (56961 rows)
+  passed: Amount, V1 and Class are not empty
+  passed: Amount and V1 are decimal numbers
+  passed: Amount is not negative
+  passed: Class is 0 or 1
+rows 80-100% (56962 rows)
+  passed: Amount, V1 and Class are not empty
+  passed: Amount and V1 are decimal numbers
+  passed: Amount is not negative
+  passed: Class is 0 or 1

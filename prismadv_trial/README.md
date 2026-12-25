@@ -26,3 +26,10 @@ These results say little about PrismaDV in general: one simple script, 4 columns
 To repeat it, clone PrismaDV into a `PrismaDV` folder inside this one, create `sample.csv` from the
 [Kaggle dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) with the 4 columns above,
 set `GEMINI_API_KEY`, and run `uv run --project PrismaDV python run_fraud.py gemini-3.1-flash-lite`.
+
+## Sensible checks on later data
+PrismaDV's sample came only from the first 60% of the data. I rewrote its sensible suggestions in `pandas`
+(PrismaDV itself was not run again) and applied them to the later 113,923 rows. All checks passed in both periods.
+These rows are from the same dataset and two days, so this is not a test on newly collected data.
+
+Script: `check_later_data.py` (needs `data/creditcard.csv`). Output: `check_later_data_output.txt`.
