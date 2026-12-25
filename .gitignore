@@ -1,0 +1,5 @@
+data/
+*.csv.zip
+catboost_info/
+.ipynb_checkpoints/
+test_notebook.ipynb
