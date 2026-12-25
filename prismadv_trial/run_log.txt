@@ -1,0 +1,396 @@
+Gemini API key: ··········
+/content/PrismaDV/.venv/lib/python3.12/site-packages/pydeequ/configs.py:44: SyntaxWarning: invalid escape sequence '\.'
+  IS_DEEQU_V1 = re.search("com\.amazon\.deequ\:deequ\:1.*", DEEQU_MAVEN_COORD) is not None
+:: loading settings :: url = jar:file:/content/PrismaDV/.venv/lib/python3.12/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+com.amazon.deequ#deequ added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-0932cb38-6603-49df-9c3e-d962b54aaacd;1.0
+	confs: [default]
+	found com.amazon.deequ#deequ;2.0.8-spark-3.5 in central
+	found org.scala-lang#scala-reflect;2.12.10 in central
+	found org.scalanlp#breeze_2.12;2.1.0 in central
+	found org.scalanlp#breeze-macros_2.12;2.1.0 in central
+	found org.typelevel#spire_2.12;0.17.0 in central
+	found org.typelevel#spire-macros_2.12;0.17.0 in central
+	found org.typelevel#algebra_2.12;2.0.1 in central
+	found org.typelevel#cats-kernel_2.12;2.1.1 in central
+	found org.typelevel#spire-platform_2.12;0.17.0 in central
+	found org.typelevel#spire-util_2.12;0.17.0 in central
+	found dev.ludovic.netlib#blas;3.0.1 in central
+	found dev.ludovic.netlib#lapack;3.0.1 in central
+	found dev.ludovic.netlib#arpack;3.0.1 in central
+	found net.sf.opencsv#opencsv;2.3 in central
+	found com.github.wendykierp#JTransforms;3.1 in central
+	found pl.edu.icm#JLargeArrays;1.5 in central
+	found org.apache.commons#commons-math3;3.2 in central
+	found org.slf4j#slf4j-api;1.7.5 in central
+	found org.scala-lang.modules#scala-collection-compat_2.12;2.7.0 in central
+downloading https://repo1.maven.org/maven2/com/amazon/deequ/deequ/2.0.8-spark-3.5/deequ-2.0.8-spark-3.5.jar ...
+	[SUCCESSFUL ] com.amazon.deequ#deequ;2.0.8-spark-3.5!deequ.jar (143ms)
+downloading https://repo1.maven.org/maven2/org/scala-lang/scala-reflect/2.12.10/scala-reflect-2.12.10.jar ...
+	[SUCCESSFUL ] org.scala-lang#scala-reflect;2.12.10!scala-reflect.jar (255ms)
+downloading https://repo1.maven.org/maven2/org/scalanlp/breeze_2.12/2.1.0/breeze_2.12-2.1.0.jar ...
+	[SUCCESSFUL ] org.scalanlp#breeze_2.12;2.1.0!breeze_2.12.jar (398ms)
+downloading https://repo1.maven.org/maven2/org/scalanlp/breeze-macros_2.12/2.1.0/breeze-macros_2.12-2.1.0.jar ...
+	[SUCCESSFUL ] org.scalanlp#breeze-macros_2.12;2.1.0!breeze-macros_2.12.jar (47ms)
+downloading https://repo1.maven.org/maven2/dev/ludovic/netlib/blas/3.0.1/blas-3.0.1.jar ...
+	[SUCCESSFUL ] dev.ludovic.netlib#blas;3.0.1!blas.jar (57ms)
+downloading https://repo1.maven.org/maven2/dev/ludovic/netlib/lapack/3.0.1/lapack-3.0.1.jar ...
+	[SUCCESSFUL ] dev.ludovic.netlib#lapack;3.0.1!lapack.jar (61ms)
+downloading https://repo1.maven.org/maven2/dev/ludovic/netlib/arpack/3.0.1/arpack-3.0.1.jar ...
+	[SUCCESSFUL ] dev.ludovic.netlib#arpack;3.0.1!arpack.jar (40ms)
+downloading https://repo1.maven.org/maven2/net/sf/opencsv/opencsv/2.3/opencsv-2.3.jar ...
+	[SUCCESSFUL ] net.sf.opencsv#opencsv;2.3!opencsv.jar (40ms)
+downloading https://repo1.maven.org/maven2/com/github/wendykierp/JTransforms/3.1/JTransforms-3.1.jar ...
+	[SUCCESSFUL ] com.github.wendykierp#JTransforms;3.1!JTransforms.jar (67ms)
+downloading https://repo1.maven.org/maven2/org/apache/commons/commons-math3/3.2/commons-math3-3.2.jar ...
+	[SUCCESSFUL ] org.apache.commons#commons-math3;3.2!commons-math3.jar (67ms)
+downloading https://repo1.maven.org/maven2/org/slf4j/slf4j-api/1.7.5/slf4j-api-1.7.5.jar ...
+	[SUCCESSFUL ] org.slf4j#slf4j-api;1.7.5!slf4j-api.jar (41ms)
+downloading https://repo1.maven.org/maven2/org/scala-lang/modules/scala-collection-compat_2.12/2.7.0/scala-collection-compat_2.12-2.7.0.jar ...
+	[SUCCESSFUL ] org.scala-lang.modules#scala-collection-compat_2.12;2.7.0!scala-collection-compat_2.12.jar (53ms)
+downloading https://repo1.maven.org/maven2/org/typelevel/spire_2.12/0.17.0/spire_2.12-0.17.0.jar ...
+	[SUCCESSFUL ] org.typelevel#spire_2.12;0.17.0!spire_2.12.jar (119ms)
+downloading https://repo1.maven.org/maven2/org/typelevel/spire-macros_2.12/0.17.0/spire-macros_2.12-0.17.0.jar ...
+	[SUCCESSFUL ] org.typelevel#spire-macros_2.12;0.17.0!spire-macros_2.12.jar (45ms)
+downloading https://repo1.maven.org/maven2/org/typelevel/spire-platform_2.12/0.17.0/spire-platform_2.12-0.17.0.jar ...
+	[SUCCESSFUL ] org.typelevel#spire-platform_2.12;0.17.0!spire-platform_2.12.jar (37ms)
+downloading https://repo1.maven.org/maven2/org/typelevel/spire-util_2.12/0.17.0/spire-util_2.12-0.17.0.jar ...
+	[SUCCESSFUL ] org.typelevel#spire-util_2.12;0.17.0!spire-util_2.12.jar (40ms)
+downloading https://repo1.maven.org/maven2/org/typelevel/algebra_2.12/2.0.1/algebra_2.12-2.0.1.jar ...
+	[SUCCESSFUL ] org.typelevel#algebra_2.12;2.0.1!algebra_2.12.jar (60ms)
+downloading https://repo1.maven.org/maven2/org/typelevel/cats-kernel_2.12/2.1.1/cats-kernel_2.12-2.1.1.jar ...
+	[SUCCESSFUL ] org.typelevel#cats-kernel_2.12;2.1.1!cats-kernel_2.12.jar (75ms)
+downloading https://repo1.maven.org/maven2/pl/edu/icm/JLargeArrays/1.5/JLargeArrays-1.5.jar ...
+	[SUCCESSFUL ] pl.edu.icm#JLargeArrays;1.5!JLargeArrays.jar (43ms)
+:: resolution report :: resolve 4797ms :: artifacts dl 1711ms
+	:: modules in use:
+	com.amazon.deequ#deequ;2.0.8-spark-3.5 from central in [default]
+	com.github.wendykierp#JTransforms;3.1 from central in [default]
+	dev.ludovic.netlib#arpack;3.0.1 from central in [default]
+	dev.ludovic.netlib#blas;3.0.1 from central in [default]
+	dev.ludovic.netlib#lapack;3.0.1 from central in [default]
+	net.sf.opencsv#opencsv;2.3 from central in [default]
+	org.apache.commons#commons-math3;3.2 from central in [default]
+	org.scala-lang#scala-reflect;2.12.10 from central in [default]
+	org.scala-lang.modules#scala-collection-compat_2.12;2.7.0 from central in [default]
+	org.scalanlp#breeze-macros_2.12;2.1.0 from central in [default]
+	org.scalanlp#breeze_2.12;2.1.0 from central in [default]
+	org.slf4j#slf4j-api;1.7.5 from central in [default]
+	org.typelevel#algebra_2.12;2.0.1 from central in [default]
+	org.typelevel#cats-kernel_2.12;2.1.1 from central in [default]
+	org.typelevel#spire-macros_2.12;0.17.0 from central in [default]
+	org.typelevel#spire-platform_2.12;0.17.0 from central in [default]
+	org.typelevel#spire-util_2.12;0.17.0 from central in [default]
+	org.typelevel#spire_2.12;0.17.0 from central in [default]
+	pl.edu.icm#JLargeArrays;1.5 from central in [default]
+	:: evicted modules:
+	org.scala-lang#scala-reflect;2.12.15 by [org.scala-lang#scala-reflect;2.12.10] in [default]
+	org.scala-lang.modules#scala-collection-compat_2.12;2.2.0 by [org.scala-lang.modules#scala-collection-compat_2.12;2.7.0] in [default]
+	org.apache.commons#commons-math3;3.5 by [org.apache.commons#commons-math3;3.2] in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   22  |   19  |   19  |   3   ||   19  |   19  |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-0932cb38-6603-49df-9c3e-d962b54aaacd
+	confs: [default]
+	19 artifacts copied, 0 already retrieved (33887kB/179ms)
+26/12/25 21:31:22 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+	Determining accessed columns...
+	Inspecting data flow for column: Class
+	Inspecting data flow for column: Time
+	Inspecting data flow for column: V1
+	Inspecting data flow for column: Amount
+	Generating assumptions for column: Class
+	Generating assumptions for column: Time
+	Generating assumptions for column: V1
+	Generating assumptions for column: Amount
+	Generating constraint code...
+CodeEntry(suggestion=".isContainedIn('Class', [0, 1])", uid='80a56fde-f9fb-4765-b96e-e08922c9ef73', validity=False, reason_if_invalid="Unable to instantiate constraint '.isContainedIn('Class', [0, 1])': An error occurred while calling None.None. Trace:\npy4j.Py4JException: Cannot convert java.lang.Integer to java.lang.String\n\tat py4j.commands.ArrayCommand.convertArgument(ArrayCommand.java:166)\n\tat py4j.commands.ArrayCommand.setArray(ArrayCommand.java:144)\n\tat py4j.commands.ArrayCommand.execute(ArrayCommand.java:97)\n\tat py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\n\tat py4j.ClientServerConnection.run(ClientServerConnection.java:106)\n\tat java.base/java.lang.Thread.run(Thread.java:840)\n\n", level='error', source_assumptions=['847b1ec0-f63c-432a-8593-b5a69791cde4'])
+CodeEntry(suggestion=".isComplete('Class')", uid='b3218b51-437c-48e8-8e8a-af5f0be06502', validity=True, reason_if_invalid='', level='error', source_assumptions=['cddc3e75-9821-4ca3-8e94-da507c75db54'])
+Python Callback server started!
+CodeEntry(suggestion=".satisfies('`Class` == 1', 'Minority Class Presence', lambda x: x > 0)", uid='63b27000-194e-40c8-b349-6b9e7dbae453', validity=True, reason_if_invalid='', level='warning', source_assumptions=['9edc1312-65af-4963-bed8-1c1c11980900'])
+	Generating constraint code...
+CodeEntry(suggestion=".isComplete('Time')", uid='96153024-c3a6-4d90-8c4a-9f12b85b1d4c', validity=True, reason_if_invalid='', level='error', source_assumptions=['e01ed120-a6a1-42d9-91fb-e50e9407a255'])
+CodeEntry(suggestion=".hasDataType('Time', ConstrainableDataTypes.Fractional)", uid='3b76f81b-b0ee-4b7a-b85b-f4c8ffdff0d5', validity=True, reason_if_invalid='', level='error', source_assumptions=['2ac33fd2-127f-4ac0-b2a6-ecfba2493915'])
+	Generating constraint code...
+CodeEntry(suggestion=".isComplete('V1')", uid='c5b56266-2694-4afe-9bae-8867204b4b5d', validity=True, reason_if_invalid='', level='error', source_assumptions=['d1590642-27b6-4eec-a3d7-c1f2ef00357e'])
+CodeEntry(suggestion=".hasDataType('V1', ConstrainableDataTypes.Fractional)", uid='32393978-5e91-43d5-8dda-ad5722748253', validity=True, reason_if_invalid='', level='error', source_assumptions=['1228be27-7ac6-4016-803f-7991eaaf6d65'])
+CodeEntry(suggestion=".hasNumberOfDistinctValues('V1', lambda x: x >= 2000, binningUdf=None, maxBins=10000)", uid='f70636a7-5ce4-4795-9785-411da7543a29', validity=False, reason_if_invalid="Constraint '.hasNumberOfDistinctValues('V1', lambda x: x >= 2000, binningUdf=None, maxBins=10000)' failed on data sample: Cannot return histogram values for more than 1000 values", level='warning', source_assumptions=['c0b80367-b7a8-4bf0-8b8d-5ef491165a52'])
+	Generating constraint code...
+CodeEntry(suggestion=".isComplete('Amount')", uid='5de2a422-9649-4ab5-af01-27f9a22c8d64', validity=True, reason_if_invalid='', level='error', source_assumptions=['3586e1ba-eb91-4fa9-820a-fbffcd0e7d62'])
+CodeEntry(suggestion=".isNonNegative('Amount', lambda x: x == 1)", uid='a1bb23e2-9aad-4b90-952c-2ce625a7c0e0', validity=True, reason_if_invalid='', level='error', source_assumptions=['06a30e3d-e443-4def-bc84-483d19b7fd33'])
+CodeEntry(suggestion=".hasDataType('Amount', ConstrainableDataTypes.Fractional)", uid='8a806ec1-0543-4547-a453-18ca80e3ce05', validity=True, reason_if_invalid='', level='error', source_assumptions=['4cf8a620-9bf5-4592-ba45-9771af463e88'])
+model: gemini-3.1-flash-lite
+constraints:
+  Amount:
+    code:
+    - suggestion: .isComplete('Amount')
+      validity: true
+      reason_if_invalid: ''
+      level: error
+      uid: 5de2a422-9649-4ab5-af01-27f9a22c8d64
+      source_assumptions:
+      - 3586e1ba-eb91-4fa9-820a-fbffcd0e7d62
+    - suggestion: '.isNonNegative(''Amount'', lambda x: x == 1)'
+      validity: true
+      reason_if_invalid: ''
+      level: error
+      uid: a1bb23e2-9aad-4b90-952c-2ce625a7c0e0
+      source_assumptions:
+      - 06a30e3d-e443-4def-bc84-483d19b7fd33
+    - suggestion: .hasDataType('Amount', ConstrainableDataTypes.Fractional)
+      validity: true
+      reason_if_invalid: ''
+      level: error
+      uid: 8a806ec1-0543-4547-a453-18ca80e3ce05
+      source_assumptions:
+      - 4cf8a620-9bf5-4592-ba45-9771af463e88
+    assumptions:
+    - text: 'The ''Amount'' column must not contain null values, as the SMOTE algorithm
+        (line 18) and CatBoost (line 20) cannot handle missing values in numeric input
+        features. We could represent this assumption as a deequ constraint like this:
+        .isComplete("Amount")'
+      sources:
+      - start_line: 18
+        end_line: 20
+        file: ''
+      uid: 3586e1ba-eb91-4fa9-820a-fbffcd0e7d62
+    - text: 'The ''Amount'' column should contain non-negative values, as transaction
+        amounts represent monetary values which are typically positive or zero. Negative
+        values could indicate data errors or anomalies that might skew the fraud detection
+        model. We could represent this assumption as a deequ constraint like this:
+        .satisfies("Amount >= 0", "Non-negative Amount", lambda x: x == 1)'
+      sources:
+      - start_line: 18
+        end_line: 20
+        file: ''
+      uid: 06a30e3d-e443-4def-bc84-483d19b7fd33
+    - text: 'The ''Amount'' column should contain numeric (fractional) values to be
+        compatible with the CatBoost classifier''s feature processing requirements.
+        We could represent this assumption as a deequ constraint like this: .hasDataType("Amount",
+        ConstrainableDataTypes.Fractional)'
+      sources:
+      - start_line: 14
+        end_line: 20
+        file: ''
+      uid: 4cf8a620-9bf5-4592-ba45-9771af463e88
+  Class:
+    code:
+    - suggestion: .isContainedIn('Class', [0, 1])
+      validity: false
+      reason_if_invalid: "Unable to instantiate constraint '.isContainedIn('Class',\
+        \ [0, 1])': An error occurred while calling None.None. Trace:\npy4j.Py4JException:\
+        \ Cannot convert java.lang.Integer to java.lang.String\n\tat py4j.commands.ArrayCommand.convertArgument(ArrayCommand.java:166)\n\
+        \tat py4j.commands.ArrayCommand.setArray(ArrayCommand.java:144)\n\tat py4j.commands.ArrayCommand.execute(ArrayCommand.java:97)\n\
+        \tat py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)\n\
+        \tat py4j.ClientServerConnection.run(ClientServerConnection.java:106)\n\t\
+        at java.base/java.lang.Thread.run(Thread.java:840)\n\n"
+      level: error
+      uid: 80a56fde-f9fb-4765-b96e-e08922c9ef73
+      source_assumptions:
+      - 847b1ec0-f63c-432a-8593-b5a69791cde4
+    - suggestion: .isComplete('Class')
+      validity: true
+      reason_if_invalid: ''
+      level: error
+      uid: b3218b51-437c-48e8-8e8a-af5f0be06502
+      source_assumptions:
+      - cddc3e75-9821-4ca3-8e94-da507c75db54
+    - suggestion: '.satisfies(''`Class` == 1'', ''Minority Class Presence'', lambda
+        x: x > 0)'
+      validity: true
+      reason_if_invalid: ''
+      level: warning
+      uid: 63b27000-194e-40c8-b349-6b9e7dbae453
+      source_assumptions:
+      - 9edc1312-65af-4963-bed8-1c1c11980900
+    assumptions:
+    - text: 'The ''Class'' column should only contain binary values (0 or 1), as it
+        represents a classification target for a fraud detection model. We could represent
+        this as a deequ constraint: .isContainedIn(''Class'', [0, 1])'
+      sources:
+      - start_line: 11
+        end_line: 11
+        file: ''
+      - start_line: 20
+        end_line: 20
+        file: ''
+      uid: 847b1ec0-f63c-432a-8593-b5a69791cde4
+    - text: 'The ''Class'' column should not contain null values, as the downstream
+        SMOTE oversampling and CatBoost classification algorithms require complete
+        target labels for training. We could represent this as a deequ constraint:
+        .hasCompleteness(''Class'', 1.0)'
+      sources:
+      - start_line: 18
+        end_line: 18
+        file: ''
+      - start_line: 20
+        end_line: 20
+        file: ''
+      uid: cddc3e75-9821-4ca3-8e94-da507c75db54
+    - text: 'The ''Class'' column should exhibit class imbalance, as the downstream
+        task involves SMOTE (Synthetic Minority Over-sampling Technique) to handle
+        fraud detection. We could represent this as a threshold constraint on the
+        ratio of positive cases: .satisfies(''`Class` == 1'', ''Minority Class Presence'',
+        lambda x: x > 0)'
+      sources:
+      - start_line: 2
+        end_line: 2
+        file: ''
+      - start_line: 18
+        end_line: 18
+        file: ''
+      uid: 9edc1312-65af-4963-bed8-1c1c11980900
+  Time:
+    code:
+    - suggestion: .isComplete('Time')
+      validity: true
+      reason_if_invalid: ''
+      level: error
+      uid: 96153024-c3a6-4d90-8c4a-9f12b85b1d4c
+      source_assumptions:
+      - e01ed120-a6a1-42d9-91fb-e50e9407a255
+    - suggestion: .hasDataType('Time', ConstrainableDataTypes.Fractional)
+      validity: true
+      reason_if_invalid: ''
+      level: error
+      uid: 3b76f81b-b0ee-4b7a-b85b-f4c8ffdff0d5
+      source_assumptions:
+      - 2ac33fd2-127f-4ac0-b2a6-ecfba2493915
+    assumptions:
+    - text: 'The ''Time'' column should contain no null values, as the downstream
+        model (CatBoostClassifier) does not perform imputation on this column and
+        typically requires complete numeric input to avoid training errors. We could
+        represent this assumption as a deequ constraint like this: .isComplete(''Time'')'
+      sources:
+      - start_line: 11
+        end_line: 11
+        file: ''
+      - start_line: 20
+        end_line: 20
+        file: ''
+      uid: e01ed120-a6a1-42d9-91fb-e50e9407a255
+    - text: 'The ''Time'' column should contain numeric values (Fractional) to be
+        compatible with the CatBoostClassifier, which expects numeric features for
+        training. We could represent this assumption as a deequ constraint like this:
+        .hasDataType(''Time'', ConstrainableDataTypes.Fractional)'
+      sources:
+      - start_line: 11
+        end_line: 11
+        file: ''
+      - start_line: 20
+        end_line: 20
+        file: ''
+      uid: 2ac33fd2-127f-4ac0-b2a6-ecfba2493915
+  V1:
+    code:
+    - suggestion: .isComplete('V1')
+      validity: true
+      reason_if_invalid: ''
+      level: error
+      uid: c5b56266-2694-4afe-9bae-8867204b4b5d
+      source_assumptions:
+      - d1590642-27b6-4eec-a3d7-c1f2ef00357e
+    - suggestion: .hasDataType('V1', ConstrainableDataTypes.Fractional)
+      validity: true
+      reason_if_invalid: ''
+      level: error
+      uid: 32393978-5e91-43d5-8dda-ad5722748253
+      source_assumptions:
+      - 1228be27-7ac6-4016-803f-7991eaaf6d65
+    - suggestion: '.hasNumberOfDistinctValues(''V1'', lambda x: x >= 2000, binningUdf=None,
+        maxBins=10000)'
+      validity: false
+      reason_if_invalid: 'Constraint ''.hasNumberOfDistinctValues(''V1'', lambda x:
+        x >= 2000, binningUdf=None, maxBins=10000)'' failed on data sample: Cannot
+        return histogram values for more than 1000 values'
+      level: warning
+      uid: f70636a7-5ce4-4795-9785-411da7543a29
+      source_assumptions:
+      - c0b80367-b7a8-4bf0-8b8d-5ef491165a52
+    assumptions:
+    - text: 'The ''V1'' column should not contain null values, as the downstream CatBoost
+        model and SMOTE oversampler do not handle nulls natively and the dataset completeness
+        is currently 1.0. We could represent this as a deequ constraint: .isComplete(''V1'')'
+      sources:
+      - start_line: 18
+        end_line: 20
+        file: ''
+      uid: d1590642-27b6-4eec-a3d7-c1f2ef00357e
+    - text: 'The ''V1'' column should contain fractional numerical values, as it is
+        used as a feature in a CatBoostClassifier. This ensures the model receives
+        valid continuous input. We could represent this as a deequ constraint: .hasDataType(''V1'',
+        ConstrainableDataTypes.Fractional)'
+      sources:
+      - start_line: 19
+        end_line: 20
+        file: ''
+      uid: 1228be27-7ac6-4016-803f-7991eaaf6d65
+    - text: 'The ''V1'' column should have a sufficient number of distinct values
+        to provide meaningful variance for the fraud detection classifier. Given the
+        current 2067 distinct values, we can assume a minimum threshold of uniqueness.
+        We could represent this as a deequ constraint: .hasApproximateNumDistinctValues(''V1'',
+        2000, lambda x: x >= 2000)'
+      sources:
+      - start_line: 18
+        end_line: 20
+        file: ''
+      uid: c0b80367-b7a8-4bf0-8b8d-5ef491165a52
+cost_summary:
+  column_access_detection:
+    cost: 0.0
+    total_tokens: 933
+    prompt_tokens: 925
+    completion_tokens: 8
+    cached_prompt_tokens: 0
+    reasoning_tokens: 0
+    requests: 1
+    uncosted_requests: 1
+    elapsed_s: 0.804
+  data_flow_inspection:
+    cost: 0.0
+    total_tokens: 4461
+    prompt_tokens: 4089
+    completion_tokens: 372
+    cached_prompt_tokens: 0
+    reasoning_tokens: 0
+    requests: 4
+    uncosted_requests: 4
+    elapsed_s: 2.957
+  single_column_assumption_generation:
+    cost: 0.0
+    total_tokens: 8299
+    prompt_tokens: 6883
+    completion_tokens: 1416
+    cached_prompt_tokens: 0
+    reasoning_tokens: 0
+    requests: 4
+    uncosted_requests: 4
+    elapsed_s: 6.539
+  single_column_code_generation:
+    cost: 0.0
+    total_tokens: 22292
+    prompt_tokens: 21746
+    completion_tokens: 546
+    cached_prompt_tokens: 0
+    reasoning_tokens: 0
+    requests: 4
+    uncosted_requests: 4
+    elapsed_s: 9.354
+
+Exception ignored in: <module 'threading' from '/usr/lib/python3.12/threading.py'>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1622, in _shutdown
+    lock.acquire()
+  File "/content/PrismaDV/.venv/lib/python3.12/site-packages/pyspark/context.py", line 381, in signal_handler
+    self.cancelAllJobs()
+  File "/content/PrismaDV/.venv/lib/python3.12/site-packages/pyspark/context.py", line 2446, in cancelAllJobs
+    self._jsc.sc().cancelAllJobs()
+    ^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'sc'

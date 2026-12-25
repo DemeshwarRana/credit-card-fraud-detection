@@ -38,3 +38,6 @@ Some other models found more frauds, but most of their alerts were genuine trans
 1. Download `creditcard.csv` from the [Kaggle Credit Card Fraud Detection dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) into `data/`.
 2. `pip install -r requirements.txt` (tested with Python 3.13).
 3. Open and run `simple_fraud_detection.ipynb`.
+
+## PrismaDV trial
+I tried a research tool that suggests data checks from code. Results and notes are in [`prismadv_trial/`](prismadv_trial/).
