@@ -22,10 +22,17 @@ Chosen on validation (PR-AUC): **CatBoost, oversampled**.
 
 All scores are in `model_results.csv`. Precision and recall use a 0.5 threshold (the autoencoder's is tuned).
 
+## Conclusion
+I chose CatBoost trained on the oversampled data because it had the highest PR-AUC on the validation set. On the test set it found 59 of the 75 frauds (recall 0.79), and about three out of every four transactions it flagged were really fraud (precision 0.75).
+
+CatBoost trained on the original data scored almost the same on validation. On the test set it raised far fewer false alarms (precision 0.98) but also found fewer frauds (recall 0.69). Which one is better depends on whether a missed fraud or a false alarm costs more.
+
+Some other models found more frauds, but most of their alerts were genuine transactions. Naive Bayes and the autoencoder did not work well on this data. I did not rely on accuracy, since marking every transaction as genuine would already score above 99%.
+
 ## Limitations
-- Validation has 57 frauds and test has 75, so small differences between the top models are not meaningful.
-- PR-AUC ignores the threshold. Thresholds for the supervised models were not tuned.
-- Earlier versions of this notebook were scored on the same test period, so the test scores may be slightly optimistic.
+- There are very few frauds to evaluate on (57 in validation, 75 in test), so a difference of a few points between models could be chance.
+- The supervised models use the default 0.5 threshold. Tuning it could change the balance between recall and precision.
+- I changed the notebook after seeing earlier results on the same test data, so the test scores may be a little higher than on completely new data.
 
 ## Run it
 1. Download `creditcard.csv` from the [Kaggle Credit Card Fraud Detection dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) into `data/`.
